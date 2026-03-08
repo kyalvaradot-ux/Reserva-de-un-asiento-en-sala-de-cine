@@ -1,0 +1,22 @@
+# Tarea: Reserva de un asiento en sala de cine
+
+# Crear matriz 3x4
+asientos = [[0 for j in range(4)] for i in range(3)]
+
+# Pedir datos al usuario
+print("Ingrese fila (0 a 2):")
+f = int(input())
+
+print("Ingrese columna (0 a 3):")
+c = int(input())
+
+# Marcar asiento como reservado
+asientos[f][c] = 1
+
+# Mostrar estado de la sala
+print("Estado de la sala:")
+
+for i in range(3):
+    for j in range(4):
+        print(asientos[i][j], end=" ")
+    print()
